@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+hf_cache/
+sentence_index/
+merging_index/
+semantic_hybrid_index/
+rag_question_history.jsonl
+data/sample_documents/*
+!data/sample_documents/.keep

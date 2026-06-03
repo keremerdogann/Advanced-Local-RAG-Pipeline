@@ -1,0 +1,10 @@
+llama-index
+llama-index-embeddings-huggingface
+llama-index-llms-ollama
+trulens-eval
+litellm
+pandas
+pypdf
+openpyxl
+nest-asyncio
+tqdm
